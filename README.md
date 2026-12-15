@@ -35,7 +35,6 @@ The programming languages, libraries, web technologies and tools I use most ofte
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cmake/cmake-original.svg" width="20" height="20"/>
 
 ### 📊 Statistics
-![](https://github-contributor-stats.vercel.app/api?username=77AXEL&limit=5&theme=transparent&hide_border=true&combine_all_yearly_contributions=true)
 ![](https://77axel.pythonanywhere.com/)
 
 🎓 Certificates & Achievements
